@@ -54,7 +54,6 @@ I build mobile apps that stay reliable in the field and tools that make Android 
 | [Reflow](https://github.com/AraujoJordan/Reflow) | Kotlin Multiplatform data fetching with retries, loading states, and caching for Compose apps. |
 | [ExcuseMe](https://github.com/AraujoJordan/ExcuseMe) | A simpler way to request Android permissions. |
 | [Kobaia](https://github.com/AraujoJordan/Kobaia) | A more discoverable UIAutomator API for Android UI tests. |
-| [FlipFlopper](https://github.com/AraujoJordan/FlipFlopper) | Switch CLI AI agents mid-task while keeping context and reviewing the resulting diff. |
 
 ### How I build
 
